@@ -1,0 +1,170 @@
+/* =====================================
+        SafePath Global Styles
+===================================== */
+
+/* Google Font */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* Reset */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+/* Root Variables */
+
+:root{
+
+    --primary:#0F766E;
+
+    --primary-light:#14B8A6;
+
+    --danger:#EF4444;
+
+    --warning:#F59E0B;
+
+    --success:#22C55E;
+
+    --background:#F8FAFC;
+
+    --card:#FFFFFF;
+
+    --text:#0F172A;
+
+    --text-light:#64748B;
+
+    --border:#E2E8F0;
+
+    --shadow:
+    0 12px 30px rgba(15,23,42,.08);
+
+    --radius:24px;
+
+    --transition:.35s;
+
+}
+
+/* Body */
+
+body{
+
+    font-family:"Poppins",sans-serif;
+
+    background:linear-gradient(
+
+        180deg,
+
+        #ECFEFF,
+
+        #F8FAFC
+
+    );
+
+    color:var(--text);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-start;
+
+    overflow-x:hidden;
+
+}
+
+/* App Container */
+
+.app-container{
+
+    width:100%;
+
+    max-width:430px;
+
+    min-height:100vh;
+
+    background:var(--background);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/* Images */
+
+img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+/* Buttons */
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    background:none;
+
+    font-family:inherit;
+
+}
+
+/* Links */
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+/* Icons */
+
+i{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+
+    width:6px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#EDF2F7;
+
+}

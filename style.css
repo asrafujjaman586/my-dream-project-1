@@ -1,0 +1,373 @@
+/* ==========================================================
+   ১. CSS ভ্যারিয়েবল — একবার কালার ঠিক করে রাখলে পুরো ফাইলে
+   বারবার একই hex code লিখতে হয় না। কালার পাল্টাতে চাইলে
+   শুধু এখানে পাল্টালেই পুরো সাইটে বদলে যাবে।
+   ========================================================== */
+:root {
+  --navy: #16233F;
+  --navy-light: #223458;
+  --teal: #1FA98E;
+  --teal-soft: #E3F6F1;
+  --coral: #FF5A5F;
+  --coral-soft: #FFE6E7;
+  --amber: #F5A623;
+  --amber-soft: #FEF1DC;
+  --purple: #6C5CE7;
+  --purple-soft: #EFE9FB;
+  --text-secondary: #6B7688;
+
+  --font-heading: 'Baloo 2', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+:root{
+    --primary:#14b8a6;
+    --primary-dark:#0f9b8e;
+    --background:#f8fafc;
+    --text:#1f2937;
+    --white:#ffffff;
+}
+
+
+/* ==========================================================
+   ২. বেসিক বডি স্টাইল
+   ========================================================== */
+body {
+  font-family: var(--font-body);
+  color: var(--navy);
+  padding-top: 76px; /* fixed navbar এর জন্য জায়গা রাখা হলো */
+}
+
+h1, h2, h3, h4, h5, .brand-text {
+  font-family: var(--font-heading);
+}
+
+/* ==========================================================
+   ৩. রি-ইউজেবল কালার ইউটিলিটি ক্লাস
+   Bootstrap-এ এই কালারগুলো নেই, তাই নিজেরা বানিয়ে নিলাম
+   ========================================================== */
+.text-teal { color: var(--teal) !important; }
+.text-coral { color: var(--coral) !important; }
+.text-amber { color: var(--amber) !important; }
+.text-purple { color: var(--purple) !important; }
+.text-navy { color: var(--navy) !important; }
+.text-teal-light { color: #B9EDE0 !important; }
+
+.bg-teal-soft { background-color: var(--teal-soft) !important; }
+.bg-coral-soft { background-color: var(--coral-soft) !important; }
+.bg-amber-soft { background-color: var(--amber-soft) !important; }
+.bg-purple-soft { background-color: var(--purple-soft) !important; }
+.bg-light-soft { background-color: #F5F7FA !important; }
+
+.btn-teal {
+  background-color: var(--teal);
+  color: #fff;
+  border: none;
+}
+.btn-teal:hover {
+  background-color: #178F78;
+  color: #fff;
+}
+
+/* ==========================================================
+   ৪. NAVBAR
+   ========================================================== */
+.navbar .nav-link {
+  color: var(--navy);
+  font-weight: 500;
+}
+.navbar .nav-link:hover {
+  color: var(--teal);
+}
+
+/* ==========================================================
+   ৫. HERO SECTION
+   ========================================================== */
+.hero-section {
+  padding: 4rem 0 3rem;
+  background: linear-gradient(180deg, #F5F9FF 0%, #FFFFFF 100%);
+}
+
+.hero-heading {
+  line-height: 1.25;
+}
+
+/* ---- ফোন মকআপ (pure CSS, কোনো ইমেজ ছাড়াই বানানো) ---- */
+.phone-mockup {
+  width: 280px;
+  background: var(--navy);
+  border-radius: 34px;
+  padding: 10px;
+  box-shadow: 0 20px 50px rgba(22, 35, 63, 0.25);
+}
+
+.phone-notch {
+  width: 70px;
+  height: 16px;
+  background: var(--navy);
+  border-radius: 10px;
+  margin: 6px auto 10px;
+  position: relative;
+}
+.phone-notch::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 40px;
+  height: 6px;
+  background: #0E1728;
+  border-radius: 10px;
+}
+
+.phone-screen {
+  background: #F5F7FA;
+  border-radius: 24px;
+  padding: 16px;
+  min-height: 300px;
+}
+
+.child-card {
+  background: var(--navy);
+  border-radius: 16px;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+}
+
+/* pulsing radar effect — সন্তানের ডিভাইস "লাইভ" আছে বোঝানোর জন্য */
+.pulse-avatar {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--navy);
+  flex-shrink: 0;
+}
+.pulse-avatar::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+  background: var(--teal);
+  opacity: 0.4;
+  animation: pulse 2.2s ease-out infinite;
+  z-index: -1;
+}
+@keyframes pulse {
+  0%   { transform: scale(0.7); opacity: 0.5; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+
+.dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background: var(--teal);
+  border-radius: 50%;
+  margin-right: 3px;
+}
+
+.map-preview {
+  height: 120px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #DCEBFB, #EAF2FB);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.map-preview i {
+  font-size: 26px;
+  color: var(--coral);
+}
+
+/* ==========================================================
+   ৬. FEATURE কার্ড
+   ========================================================== */
+.feature-card {
+  background: #fff;
+  border: 1px solid #EDEFF3;
+  border-radius: 16px;
+  padding: 1.75rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(22, 35, 63, 0.08);
+}
+
+.feature-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.section-heading {
+  font-size: 2rem;
+}
+
+/* ==========================================================
+   ৭. HOW IT WORKS — ধাপ নাম্বার
+   ========================================================== */
+.step-number {
+  width: 56px;
+  height: 56px;
+  line-height: 56px;
+  background: var(--navy);
+  color: #fff;
+  border-radius: 50%;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 20px;
+  margin: 0 auto;
+}
+
+/* ==========================================================
+   ৮. CTA বক্স
+   ========================================================== */
+.cta-box {
+  background: var(--navy);
+  border-radius: 24px;
+}
+
+/* ==========================================================
+   ৯. রেসপন্সিভ — মোবাইলে ফোন মকআপ একটু ছোট রাখা হলো
+   ========================================================== */
+@media (max-width: 991px) {
+  .phone-mockup {
+    width: 240px;
+  }
+}
+/* ===========================
+   LOGIN SECTION
+=========================== */
+
+.login-section{
+
+    background:#f8fbff;
+
+}
+
+.login-card{
+
+    background:#ffffff;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.login-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.login-card h2{
+
+    font-weight:700;
+
+}
+
+.custom-input{
+
+    height:52px;
+
+    border-radius:12px;
+
+}
+
+.custom-input:focus{
+
+    box-shadow:none;
+
+    border:2px solid #14b8a6;
+
+}
+
+.forgot-link{
+
+    color:#14b8a6;
+
+    text-decoration:none;
+
+    font-size:14px;
+
+}
+
+.forgot-link:hover{
+
+    text-decoration:underline;
+
+}
+
+.signup-link{
+
+    color:#14b8a6;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+}
+
+.signup-link:hover{
+
+    text-decoration:underline;
+
+}
+body{
+    background:#f5f7fb;
+}
+
+.card{
+    border-radius:20px;
+}
+
+.form-control{
+    height:50px;
+    border-radius:12px;
+}
+
+.btn-primary{
+    border-radius:12px;
+    height:50px;
+}
+
+.navbar-brand{
+    font-size:28px;
+}
+.btn-teal{
+    background:#14b8a6;
+    color:white;
+    border:none;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.btn-teal:hover{
+    background:#0f9b8e;
+    color:white;
+}
+.btn-teal{
+    background:var(--primary);
+}
+
+.btn-teal:hover{
+    background:var(--primary-dark);
+}

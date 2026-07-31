@@ -1,0 +1,1409 @@
+/* =====================================
+        App Layout
+===================================== */
+
+.dashboard-main{
+
+    padding:20px;
+
+    padding-bottom:110px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:22px;
+
+}
+
+/* =====================================
+        Header
+===================================== */
+
+.dashboard-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    padding:25px 20px 10px;
+
+}
+
+.header-left{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:6px;
+
+}
+
+.welcome-text{
+
+    font-size:.90rem;
+
+    color:var(--text-light);
+
+    font-weight:500;
+
+}
+
+.guardian-name{
+
+    font-size:1.55rem;
+
+    font-weight:700;
+
+    color:var(--text);
+
+    line-height:1.2;
+
+}
+
+.guardian-tagline{
+
+    font-size:.82rem;
+
+    color:var(--text-light);
+
+}
+
+/* =====================================
+        Header Right
+===================================== */
+
+.header-right{
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+.header-btn{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:18px;
+
+    background:#fff;
+
+    box-shadow:var(--shadow);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    transition:var(--transition);
+
+}
+
+.header-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.header-btn i{
+
+    font-size:1.2rem;
+
+    color:var(--primary);
+
+}
+
+/* =====================================
+    Notification Dot
+===================================== */
+
+.notification-dot{
+
+    position:absolute;
+
+    top:11px;
+
+    right:11px;
+
+    width:10px;
+
+    height:10px;
+
+    border-radius:50%;
+
+    background:var(--danger);
+
+    border:2px solid white;
+
+}
+
+/* =====================================
+        Card Common
+===================================== */
+
+.gps-card,
+
+.map-card,
+
+.route-card,
+
+.sos-card{
+
+    background:var(--card);
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    padding:20px;
+
+}
+/* =====================================
+            GPS Card
+===================================== */
+
+.gps-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+/* Header */
+
+.gps-card-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.tracker-user{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+/* Avatar */
+
+.tracker-avatar{
+
+    width:58px;
+
+    height:58px;
+
+    border-radius:18px;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        var(--primary-light)
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#fff;
+
+    font-size:1.2rem;
+
+    font-weight:700;
+
+}
+
+/* Name */
+
+.tracker-name{
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    color:var(--text);
+
+}
+
+.tracker-id{
+
+    margin-top:4px;
+
+    font-size:.82rem;
+
+    color:var(--text-light);
+
+}
+
+/* Online Badge */
+
+.tracker-status{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:8px 14px;
+
+    border-radius:30px;
+
+    background:#ECFDF5;
+
+    color:#16A34A;
+
+    font-size:.82rem;
+
+    font-weight:600;
+
+}
+
+.status-dot{
+
+    width:10px;
+
+    height:10px;
+
+    border-radius:50%;
+
+    background:#22C55E;
+
+    animation:onlinePulse 2s infinite;
+
+}
+
+/* Divider */
+
+.gps-divider{
+
+    width:100%;
+
+    height:1px;
+
+    background:var(--border);
+
+}
+
+/* Info Grid */
+
+.gps-info-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:15px;
+
+}
+
+/* Info Box */
+
+.info-box{
+
+    background:#F8FAFC;
+
+    border:1px solid var(--border);
+
+    border-radius:18px;
+
+    padding:18px;
+
+    text-align:center;
+
+    transition:.3s;
+
+}
+
+.info-box:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+}
+
+.info-box i{
+
+    font-size:1.4rem;
+
+    color:var(--primary);
+
+    margin-bottom:10px;
+
+}
+
+.info-box h4{
+
+    font-size:1rem;
+
+    font-weight:700;
+
+    color:var(--text);
+
+}
+
+.info-box span{
+
+    display:block;
+
+    margin-top:6px;
+
+    font-size:.80rem;
+
+    color:var(--text-light);
+
+}
+
+/* Footer */
+
+.gps-card-footer{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    font-size:.9rem;
+
+}
+
+.gps-card-footer span{
+
+    color:var(--text-light);
+
+}
+
+.gps-card-footer strong{
+
+    color:var(--primary);
+
+}
+
+/* Online Pulse */
+
+@keyframes onlinePulse{
+
+    0%{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+    50%{
+
+        transform:scale(1.5);
+
+        opacity:.5;
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+/* =====================================
+            Live Map Card
+===================================== */
+
+.map-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+/* Header */
+
+.map-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.map-header h3{
+
+    font-size:1rem;
+
+    font-weight:700;
+
+    color:var(--text);
+
+}
+
+.map-header p{
+
+    margin-top:4px;
+
+    font-size:.80rem;
+
+    color:var(--text-light);
+
+}
+
+/* Expand Button */
+
+.map-expand-btn{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:14px;
+
+    background:#F1F5F9;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:.3s;
+
+}
+
+.map-expand-btn:hover{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+.map-expand-btn i{
+
+    font-size:1.1rem;
+
+}
+
+/* =====================================
+            Map Container
+===================================== */
+
+.map-container{
+
+    position:relative;
+
+    width:100%;
+
+    height:260px;
+
+    overflow:hidden;
+
+    border-radius:22px;
+
+    background:#E2E8F0;
+
+}
+
+/* Map Image */
+
+.map-image{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+}
+
+/* =====================================
+            Route Line
+===================================== */
+
+.safe-route{
+
+    position:absolute;
+
+    left:15%;
+
+    top:58%;
+
+    width:70%;
+
+    height:5px;
+
+    background:linear-gradient(
+
+        90deg,
+
+        var(--primary),
+
+        var(--primary-light)
+
+    );
+
+    border-radius:20px;
+
+}
+
+/* =====================================
+            Route Points
+===================================== */
+
+.route-point{
+
+    position:absolute;
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.12);
+
+}
+
+.route-point i{
+
+    color:var(--primary);
+
+    font-size:1rem;
+
+}
+
+/* Home */
+
+.home-point{
+
+    left:10%;
+
+    top:50%;
+
+}
+
+/* School */
+
+.school-point{
+
+    right:8%;
+
+    top:18%;
+
+}
+
+/* =====================================
+            GPS Marker
+===================================== */
+
+.gps-marker{
+
+    position:absolute;
+
+    left:15%;
+
+    top:58%;
+
+    transform:translate(-50%,-50%);
+
+    width:54px;
+
+    height:54px;
+
+    border-radius:50%;
+
+    background:#EF4444;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#fff;
+
+    box-shadow:
+        0 12px 30px rgba(239,68,68,.45);
+
+    z-index:10;
+
+}
+
+.gps-marker i{
+
+    font-size:1.35rem;
+
+}
+
+/* Accuracy Ring */
+
+.gps-ring{
+
+    position:absolute;
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    background:rgba(59,130,246,.18);
+
+    animation:gpsPulse 2s infinite;
+
+    z-index:-1;
+
+}
+
+/* =====================================
+            Footer
+===================================== */
+
+.map-footer{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    font-size:.88rem;
+
+}
+
+.map-footer strong{
+
+    color:var(--primary);
+
+}
+
+.gps-signal{
+
+    padding:7px 14px;
+
+    border-radius:30px;
+
+    background:#ECFDF5;
+
+    color:#16A34A;
+
+    font-size:.78rem;
+
+    font-weight:600;
+
+}
+
+/* =====================================
+            Animations
+===================================== */
+
+@keyframes gpsPulse{
+
+    0%{
+
+        transform:scale(.5);
+
+        opacity:.8;
+
+    }
+
+    100%{
+
+        transform:scale(2);
+
+        opacity:0;
+
+    }
+
+}
+/* =====================================
+            Route Card
+===================================== */
+
+.route-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+/* Header */
+
+.route-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.route-header h3{
+
+    font-size:1rem;
+
+    font-weight:700;
+
+}
+
+.route-header p{
+
+    margin-top:4px;
+
+    font-size:.80rem;
+
+    color:var(--text-light);
+
+}
+
+/* Edit Button */
+
+.edit-route-btn{
+
+    width:44px;
+
+    height:44px;
+
+    border-radius:14px;
+
+    background:#F1F5F9;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:.3s;
+
+}
+
+.edit-route-btn:hover{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+/* Route Status */
+
+.route-status{
+
+    padding:14px;
+
+    border-radius:16px;
+
+    background:#ECFDF5;
+
+    color:#16A34A;
+
+    text-align:center;
+
+    font-weight:600;
+
+    font-size:.92rem;
+
+}
+
+/* Route Grid */
+
+.route-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:15px;
+
+}
+
+.route-box{
+
+    background:#F8FAFC;
+
+    border:1px solid var(--border);
+
+    border-radius:18px;
+
+    padding:18px;
+
+    text-align:center;
+
+}
+
+.route-box i{
+
+    font-size:1.3rem;
+
+    color:var(--primary);
+
+    margin-bottom:10px;
+
+}
+
+.route-box h4{
+
+    font-size:1rem;
+
+    font-weight:700;
+
+}
+
+.route-box span{
+
+    display:block;
+
+    margin-top:5px;
+
+    font-size:.80rem;
+
+    color:var(--text-light);
+
+}
+
+
+/* =====================================
+            SOS Card
+===================================== */
+
+.sos-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.sos-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.sos-header h3{
+
+    font-size:1rem;
+
+    font-weight:700;
+
+}
+
+.sos-header p{
+
+    margin-top:5px;
+
+    font-size:.80rem;
+
+    color:var(--text-light);
+
+}
+
+/* Safe Badge */
+
+.safe-badge{
+
+    padding:8px 14px;
+
+    border-radius:30px;
+
+    background:#DCFCE7;
+
+    color:#16A34A;
+
+    font-size:.75rem;
+
+    font-weight:700;
+
+}
+
+/* Progress */
+
+.progress-container{
+
+    width:100%;
+
+    height:8px;
+
+    background:#E2E8F0;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+#progressBar{
+
+    width:0;
+
+    height:100%;
+
+    background:linear-gradient(
+        90deg,
+        #EF4444,
+        #F87171
+    );
+
+    transition:.1s;
+
+}
+
+/* SOS Button */
+
+.sos-button{
+
+    width:100%;
+
+    height:60px;
+
+    border-radius:18px;
+
+    background:linear-gradient(
+        135deg,
+        #EF4444,
+        #DC2626
+    );
+
+    color:#fff;
+
+    font-size:1rem;
+
+    font-weight:700;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:12px;
+
+    transition:.3s;
+
+}
+
+.sos-button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 15px 30px rgba(239,68,68,.35);
+
+}
+
+/* =====================================
+        Bottom Navigation
+===================================== */
+
+.bottom-nav{
+
+    position:fixed;
+
+    bottom:0;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:100%;
+
+    max-width:430px;
+
+    background:#fff;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+    padding:12px 0;
+
+    border-top:1px solid var(--border);
+
+    box-shadow:0 -10px 25px rgba(0,0,0,.05);
+
+    z-index:999;
+
+}
+
+.nav-item{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:6px;
+
+    color:var(--text-light);
+
+    font-size:.78rem;
+
+    transition:.3s;
+
+}
+
+.nav-item i{
+
+    font-size:1.2rem;
+
+}
+
+.nav-item.active{
+
+    color:var(--primary);
+
+    font-weight:600;
+
+}
+
+.nav-item:hover{
+
+    color:var(--primary);
+
+    transform:translateY(-2px);
+
+}
+/* =====================================
+        Notification Panel
+===================================== */
+
+.notification-panel{
+
+    position:fixed;
+
+    top:90px;
+
+    right:20px;
+
+    width:330px;
+
+    max-width:90%;
+
+    background:#fff;
+
+    border-radius:24px;
+
+    box-shadow:0 20px 45px rgba(15,23,42,.18);
+
+    padding:18px;
+
+    z-index:1000;
+
+    display:none;
+
+}
+
+.notification-panel.show{
+
+    display:block;
+
+}
+
+.notification-header{
+
+    margin-bottom:15px;
+
+}
+
+.notification-header h3{
+
+    font-size:1rem;
+
+    font-weight:700;
+
+}
+
+.notification-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:14px;
+
+}
+
+.notification-item{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:12px;
+
+    padding:14px;
+
+    border-radius:16px;
+
+    background:#F8FAFC;
+
+}
+
+.notification-item i{
+
+    font-size:1.2rem;
+
+    color:var(--primary);
+
+}
+
+.notification-item h4{
+
+    font-size:.92rem;
+
+    font-weight:600;
+
+}
+
+.notification-item p{
+
+    margin-top:4px;
+
+    font-size:.78rem;
+
+    color:var(--text-light);
+
+}
+
+/* =====================================
+        Profile Drawer
+===================================== */
+
+.profile-drawer{
+
+    position:fixed;
+
+    top:0;
+
+    right:-100%;
+
+    width:340px;
+
+    max-width:90%;
+
+    height:100vh;
+
+    background:#fff;
+
+    box-shadow:-15px 0 35px rgba(0,0,0,.12);
+
+    transition:.35s;
+
+    z-index:1100;
+
+    padding:30px 22px;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.profile-drawer.active{
+
+    right:0;
+
+}
+
+/* Header */
+
+.profile-header{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin-bottom:35px;
+
+}
+
+.profile-avatar{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:20px;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        var(--primary-light)
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#fff;
+
+    font-size:1.4rem;
+
+    font-weight:700;
+
+}
+
+.profile-header h2{
+
+    font-size:1.1rem;
+
+    font-weight:700;
+
+}
+
+.profile-header p{
+
+    margin-top:5px;
+
+    color:var(--text-light);
+
+    font-size:.82rem;
+
+}
+
+/* Menu */
+
+.profile-menu{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.menu-item{
+
+    width:100%;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:16px;
+
+    border-radius:16px;
+
+    background:#F8FAFC;
+
+    transition:.3s;
+
+    font-size:.92rem;
+
+    font-weight:500;
+
+}
+
+.menu-item:hover{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+.menu-item i{
+
+    font-size:1.2rem;
+
+}
+
+.menu-item.premium{
+
+    background:linear-gradient(
+        135deg,
+        #F59E0B,
+        #FBBF24
+    );
+
+    color:#fff;
+
+}
+
+/* =====================================
+            Overlay
+===================================== */
+
+#overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(15,23,42,.45);
+
+    backdrop-filter:blur(5px);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.35s;
+
+    z-index:1050;
+
+}
+
+#overlay.active{
+
+    opacity:1;
+
+    visibility:visible;
+
+}

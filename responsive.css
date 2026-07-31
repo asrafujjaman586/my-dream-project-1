@@ -1,0 +1,354 @@
+/* =====================================
+        Responsive Design
+===================================== */
+
+
+/* =====================================
+        Large Desktop
+===================================== */
+
+@media (min-width:1400px){
+
+    .dashboard-main{
+
+        max-width:1400px;
+
+        margin:auto;
+
+        display:grid;
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:28px;
+
+    }
+
+    .dashboard-header{
+
+        max-width:1400px;
+
+        margin:auto;
+
+        padding:35px 30px 20px;
+
+    }
+
+}
+
+
+/* =====================================
+        Desktop
+===================================== */
+
+@media (min-width:1024px){
+
+    .dashboard-main{
+
+        display:grid;
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:24px;
+
+    }
+
+    .gps-card{
+
+        grid-column:1;
+
+    }
+
+    .map-card{
+
+        grid-column:2;
+
+    }
+
+    .route-card{
+
+        grid-column:1;
+
+    }
+
+    .sos-card{
+
+        grid-column:2;
+
+    }
+
+}
+
+
+/* =====================================
+        Tablet
+===================================== */
+
+@media (min-width:768px) and (max-width:1023px){
+
+    .dashboard-main{
+
+        display:grid;
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:20px;
+
+    }
+
+    .gps-card{
+
+        grid-column:span 2;
+
+    }
+
+    .map-card{
+
+        grid-column:1;
+
+    }
+
+    .route-card{
+
+        grid-column:2;
+
+    }
+
+    .sos-card{
+
+        grid-column:span 2;
+
+    }
+
+}
+
+
+/* =====================================
+        Mobile
+===================================== */
+
+@media (max-width:767px){
+
+    .dashboard-main{
+
+        display:flex;
+
+        flex-direction:column;
+
+        gap:20px;
+
+    }
+
+}
+/* =====================================
+        Mobile Optimization
+===================================== */
+
+@media (max-width:767px){
+
+    .dashboard-header{
+
+        padding:20px 16px 10px;
+
+    }
+
+    .guardian-name{
+
+        font-size:1.3rem;
+
+    }
+
+    .guardian-tagline{
+
+        font-size:.75rem;
+
+    }
+
+    .header-btn{
+
+        width:46px;
+
+        height:46px;
+
+    }
+
+    .dashboard-main{
+
+        padding:16px;
+
+        padding-bottom:95px;
+
+    }
+
+    .gps-info-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:12px;
+
+    }
+
+    .info-box{
+
+        padding:14px;
+
+    }
+
+    .map-container{
+
+        height:220px;
+
+    }
+
+    .bottom-nav{
+
+        padding:10px 0;
+
+    }
+
+    .nav-item span{
+
+        font-size:.72rem;
+
+    }
+
+}
+
+
+/* =====================================
+        Tablet Optimization
+===================================== */
+
+@media (min-width:768px) and (max-width:1023px){
+
+    .dashboard-header{
+
+        padding:28px;
+
+    }
+
+    .dashboard-main{
+
+        padding:28px;
+
+    }
+
+    .map-container{
+
+        height:300px;
+
+    }
+
+    .profile-drawer{
+
+        width:380px;
+
+    }
+
+}
+
+
+/* =====================================
+        Desktop Optimization
+===================================== */
+
+@media (min-width:1024px){
+
+    body{
+
+        padding:30px;
+
+    }
+
+    .app-container{
+
+        max-width:1400px;
+
+        border-radius:30px;
+
+        overflow:hidden;
+
+        box-shadow:
+        0 25px 60px rgba(15,23,42,.12);
+
+    }
+
+    .dashboard-header{
+
+        padding:35px;
+
+    }
+
+    .dashboard-main{
+
+        padding:35px;
+
+    }
+
+    .map-container{
+
+        height:340px;
+
+    }
+
+    .profile-drawer{
+
+        width:400px;
+
+    }
+
+    .notification-panel{
+
+        width:360px;
+
+    }
+
+}
+
+
+/* =====================================
+        Small Mobile
+===================================== */
+
+@media (max-width:380px){
+
+    .guardian-name{
+
+        font-size:1.1rem;
+
+    }
+
+    .tracker-avatar{
+
+        width:48px;
+
+        height:48px;
+
+        font-size:1rem;
+
+    }
+
+    .gps-marker{
+
+        width:48px;
+
+        height:48px;
+
+    }
+
+    .route-point{
+
+        width:36px;
+
+        height:36px;
+
+    }
+
+    .sos-button{
+
+        height:54px;
+
+        font-size:.9rem;
+
+    }
+
+}
