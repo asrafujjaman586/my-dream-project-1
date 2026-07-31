@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafePath — Child GPS Tracker</title>
+
+  <!-- Bootstrap 5 CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- আমাদের নিজের CSS ফাইল (Bootstrap-এর পরে link করতে হয়, নাহলে override হবে না) -->
+   <link rel="stylesheet" href="CSS/style.css">
+
+</head>
+<body>
+
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold brand-text" href="#">
+        <i class="bi bi-shield-check text-teal"></i> SafePath
+      </a>
+
+      <!-- Mobile-এ hamburger menu button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4">
+          <li class="nav-item"><a class="nav-link" href="#features">ফিচার</a></li>
+          <li class="nav-item"><a class="nav-link" href="#how-it-works">যেভাবে কাজ করে</a></li>
+          <li class="nav-item">
+    
+    <a class="nav-link" href="price.html">মূল্য</a>
+</li>
+</li>
+          <li class="nav-item">
+            <a class="btn btn-outline-dark rounded-pill px-3" href="login.html">
+   
+    লগইন
+</a>
+          </li>
+          <li class="nav-item">
+            <a class="btn btn-teal rounded-pill px-4 ms-lg-2" href="signup.html">
+    শুরু করুন
+</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <header class="hero-section">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+
+        <!-- বাম দিকে টেক্সট -->
+        <div class="col-lg-6">
+          <span class="badge bg-teal-soft text-teal fw-medium px-3 py-2 rounded-pill mb-3">
+            <i class="bi bi-heart-fill"></i> প্যারেন্টদের জন্য তৈরি
+          </span>
+          <h1 class="display-5 fw-bold hero-heading mb-3">
+            আপনার সন্তান কোথায়, <span class="text-teal">সবসময় জানুন</span>
+          </h1>
+          <p class="lead text-secondary mb-4">
+            রিয়েল-টাইম লোকেশন, নিরাপদ রুট মনিটরিং আর ইমার্জেন্সি SOS অ্যালার্ট —
+            সবকিছু একটা সহজ অ্যাপে। স্কুলে ঢোকা-বের হওয়ার নোটিফিকেশন সরাসরি আপনার ফোনে।
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <button id="startTrialBtn" class="btn btn-teal btn-lg rounded-pill px-4">
+  ফ্রি ট্রায়াল শুরু করুন
+</button>
+            <a href="#how-it-works" class="btn btn-outline-dark btn-lg rounded-pill px-4">
+              <i class="bi bi-play-circle"></i> কীভাবে কাজ করে দেখুন
+            </a>
+          </div>
+
+          <div class="d-flex align-items-center gap-4 mt-4 text-secondary small">
+            <span><i class="bi bi-check-circle-fill text-teal"></i> কোনো ক্রেডিট কার্ড লাগবে না</span>
+            <span><i class="bi bi-check-circle-fill text-teal"></i> 30 দিন ফ্রি</span>
+          </div>
+        </div>
+
+        <!-- ডান দিকে ফোন মকআপ (CSS দিয়ে বানানো) -->
+        <div class="col-lg-6">
+          <div class="phone-mockup mx-auto">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <div>
+                  <p class="mb-0 fw-semibold small">সুপ্রভাত, রুমা</p>
+                  <p class="mb-0 text-secondary" style="font-size:11px;">সোমবার, ১৪ জুলাই</p>
+                </div>
+                <i class="bi bi-bell fs-5 text-navy"></i>
+              </div>
+
+              <div class="child-card">
+                <div class="pulse-avatar">
+                  <span>তা</span>
+                </div>
+                <div class="flex-grow-1 ms-2">
+                  <p class="mb-0 fw-semibold text-white small">তানভীর</p>
+                  <p class="mb-0 text-teal-light" style="font-size:11px;">
+                    <span class="dot"></span> লাইভ, নিরাপদ পথে আছে
+                  </p>
+                </div>
+                <div class="text-end">
+                  <p class="mb-0 text-white small"><i class="bi bi-battery-half text-amber"></i> 62%</p>
+                </div>
+              </div>
+
+              <div class="map-preview mt-3">
+                <i class="bi bi-geo-alt-fill"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== FEATURES SECTION ========== -->
+  <section id="features" class="py-5 py-lg-6">
+    <div class="container py-5">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold section-heading">যা যা থাকছে অ্যাপে</h2>
+        <p class="text-secondary">সন্তানের নিরাপত্তার জন্য প্রয়োজনীয় সবকিছু, এক জায়গায়</p>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- ফিচার কার্ড: প্রতিটা .col এর ভেতর একই স্ট্রাকচার, শুধু আইকন/টেক্সট পাল্টে পাল্টে ব্যবহার করা হয়েছে -->
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-card h-100">
+            <div class="feature-icon bg-teal-soft text-teal"><i class="bi bi-geo-alt"></i></div>
+            <h5 class="fw-semibold mt-3">লাইভ লোকেশন</h5>
+            <p class="text-secondary mb-0">সন্তান কোথায় আছে, ম্যাপে রিয়েল-টাইমে দেখুন।</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-card h-100">
+            <div class="feature-icon bg-coral-soft text-coral"><i class="bi bi-exclamation-triangle"></i></div>
+            <h5 class="fw-semibold mt-3">SOS ইমার্জেন্সি অ্যালার্ট</h5>
+            <p class="text-secondary mb-0">এক ট্যাপে জরুরি সাহায্যের বার্তা পাঠাতে পারবে সন্তান।</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-card h-100">
+            <div class="feature-icon bg-purple-soft text-purple"><i class="bi bi-clock-history"></i></div>
+            <h5 class="fw-semibold mt-3">লোকেশন হিস্ট্রি</h5>
+            <p class="text-secondary mb-0">সারাদিনের চলাচলের টাইমলাইন দেখুন, কখন কোথায় ছিল।</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-card h-100">
+            <div class="feature-icon bg-amber-soft text-amber"><i class="bi bi-signpost-split"></i></div>
+            <h5 class="fw-semibold mt-3">নিরাপদ পথ মনিটরিং</h5>
+            <p class="text-secondary mb-0">বাসা-স্কুল রুট থেকে সরে গেলে সাথে সাথে নোটিফিকেশন পাবেন।</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-card h-100">
+            <div class="feature-icon bg-teal-soft text-teal"><i class="bi bi-battery-charging"></i></div>
+            <h5 class="fw-semibold mt-3">ব্যাটারি ও ডিভাইস স্ট্যাটাস</h5>
+            <p class="text-secondary mb-0">ডিভাইসের চার্জ আর সিগন্যাল স্ট্যাটাস সবসময় নজরে রাখুন।</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="feature-card h-100">
+            <div class="feature-icon bg-coral-soft text-coral"><i class="bi bi-shield-lock"></i></div>
+            <h5 class="fw-semibold mt-3">সেফ জোন অ্যালার্ট</h5>
+            <p class="text-secondary mb-0">স্কুল বা বাসায় ঢোকা-বের হওয়ার সাথে সাথে নোটিফিকেশন।</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS SECTION ========== -->
+  <section id="how-it-works" class="py-5 bg-light-soft">
+    <div class="container py-5">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold section-heading">মাত্র ৩ ধাপে শুরু করুন</h2>
+      </div>
+
+      <div class="row g-4 text-center">
+        <div class="col-md-4">
+          <div class="step-number">১</div>
+          <h5 class="fw-semibold mt-3">অ্যাকাউন্ট তৈরি করুন</h5>
+          <p class="text-secondary">ফোন নম্বর দিয়ে সহজে সাইন আপ করুন।</p>
+        </div>
+        <div class="col-md-4">
+          <div class="step-number">২</div>
+          <h5 class="fw-semibold mt-3">ডিভাইস কানেক্ট করুন</h5>
+          <p class="text-secondary">সন্তানের ট্র্যাকার ডিভাইস বা অ্যাপ যুক্ত করুন।</p>
+        </div>
+        <div class="col-md-4">
+          <div class="step-number">৩</div>
+          <h5 class="fw-semibold mt-3">নিশ্চিন্তে থাকুন</h5>
+          <p class="text-secondary">লাইভ লোকেশন আর অ্যালার্ট পেতে শুরু করুন।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA SECTION ========== -->
+  <section id="signup" class="py-5">
+    <div class="container py-4">
+      <div class="cta-box text-center p-5">
+        <h2 class="fw-bold text-white mb-3">আজই শুরু করুন, 30 দিন সম্পূর্ণ ফ্রি</h2>
+        <p class="text-teal-light mb-4">কোনো ক্রেডিট কার্ড ছাড়াই ট্রায়াল শুরু করুন</p>
+       <button id="trialBtn" class="btn btn-light btn-lg rounded-pill px-5 fw-semibold">
+  ফ্রি ট্রায়াল নিন
+</button>
+
+       <p id="orderMessage" class="text-center mt-3"></p>
+
+    </div>
+
+</section>
+<p id="trialMessage" class="text-white mt-3 mb-0"></p>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="py-4 border-top">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0 text-secondary small">© ২০২৬ SafePath. সর্বস্বত্ব সংরক্ষিত।</p>
+      <div class="d-flex gap-3">
+        <a href="#" class="text-secondary small">প্রাইভেসি পলিসি</a>
+        <a href="#" class="text-secondary small">শর্তাবলী</a>
+        <a href="#" class="text-secondary small">যোগাযোগ</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS bundle (navbar toggle এর জন্য দরকার) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="JAVASCRIPT/main.js"></script>
+</body>
+</html>
